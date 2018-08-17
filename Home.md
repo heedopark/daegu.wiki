@@ -12,6 +12,8 @@ Welcome to the daegu wiki!
    * Bonjour for Network 
    * raspbian-stretch-lite version
    * etcher-setup for img to microSD
+      * lite version for raspberry does not support vnc server.
+      * re-write stretch version not lite
 
 ## WIFI Configuration
    https://core-electronics.com.au/tutorials/raspberry-pi-zerow-headless-wifi-setup.html
