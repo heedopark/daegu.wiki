@@ -38,5 +38,12 @@ Welcome to the daegu wiki!
       * enable vnc
       * connect with vnc viewer in Windows PC
 
+## SAMBA service
+   * sudo apt-get install samba samba-common-bin
+   * add SAMBA user
+       * smbpasswd -a pi [pi new user]
+   * default directory
+       * /home/pi
+
 
 
