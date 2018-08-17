@@ -13,3 +13,23 @@ Welcome to the daegu wiki!
    * raspbian-stretch-lite version
    * etcher-setup for img to microSD
 
+## WIFI Configuration
+   https://core-electronics.com.au/tutorials/raspberry-pi-zerow-headless-wifi-setup.html
+
+   * wpa_supplicant.conf
+
+`  country=US` 
+  `ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev` 
+  `update_config=1` 
+  `network={` 
+ 	`ssid="MyWiFiNetwork"` 
+ 	`psk="aVeryStrongPassword"` 
+ 	`key_mgmt=WPA-PSK` 
+  `}` 
+
+## minicom install
+   `sudo apt-get install minicom`
+
+
+
+
