@@ -32,6 +32,11 @@ Welcome to the daegu wiki!
 ## minicom install
    `sudo apt-get install minicom`
 
+## vnc
+   * vnc install not tightvnc
+   * sudo raspi-config
+      * enable vnc
+      * connect with vnc viewer in Windows PC
 
 
 
